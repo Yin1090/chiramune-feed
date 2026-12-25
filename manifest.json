@@ -2,8 +2,8 @@
   "schema_version": 1,
   "feed_version": "2026.12.26.0321",
   "updated_at": "2026-12-25T20:21:37.1876544Z",
-  "app_version": "7.0.0",
-  "apk_download_url": "https://github.com/Yin1090/chiramune-feed/releases/download/v7.0.0/ChiramuneReader-v7.0.0-android.apk",
+  "app_version": "7.0.1",
+  "apk_download_url": "https://github.com/Yin1090/chiramune-feed/releases/download/v7.0.1/ChiramuneReader-v7.0.1-android.apk",
   "changelog": [
     "Kho dữ liệu đã mã hóa 2 tầng CHMR2 (App-Bound) + khóa xuất bản dịch CHMV1 (Argon2id)."
   ],
@@ -715,8 +715,8 @@
   ],
   "encrypted": "CHMR2",
   "owner_verifier": "Q0hNVjEBNqXq4u7Sw+Ez8zHYvkODUwT2C1llHpbGwrZR5u8Ky2E4Y8iS6U1LcOzvPhIRa29GNDoozthC/aj6ws5/ujZG9LI=",
-  "apk_sha256": "ef944acfb2dafd4b0e37ab2aa4c180ad9b9053a1b7ef8f1879511c9fc8a08082",
-  "win_update_url": "https://github.com/Yin1090/chiramune-feed/releases/download/v7.0.0/ChiramuneReader-v7.0.0-win64-update.zip",
-  "win_update_sha256": "4476ae2921409d04675c0a2ba185e1eb088598426d4de927b7081c3b21e6d43e",
-  "win_setup_url": "https://github.com/Yin1090/chiramune-feed/releases/download/v7.0.0/ChiramuneReader-v7.0.0-Setup.exe"
+  "apk_sha256": "417fc4d7d0323bcd341304cb5d548e56a429f87d4ef12d9413a912688ab4e380",
+  "win_update_url": "https://github.com/Yin1090/chiramune-feed/releases/download/v7.0.1/ChiramuneReader-v7.0.1-win64-update.zip",
+  "win_update_sha256": "bd03c8561f6abdbdcc657e75915e8b7eb5b9e7b05cf02a04c725d205cd125f02",
+  "win_setup_url": "https://github.com/Yin1090/chiramune-feed/releases/download/v7.0.1/ChiramuneReader-v7.0.1-Setup.exe"
 }
