@@ -1,0 +1,718 @@
+{
+  "schema_version": 1,
+  "feed_version": "2026.12.26.0307",
+  "updated_at": "2026-12-25T20:07:12.6066932Z",
+  "app_version": "6.1.0",
+  "apk_download_url": "https://github.com/Yin1090/chiramune-feed/releases/download/v6.1.0/ChiramuneReader-v6.1.0-android.apk",
+  "changelog": [
+    "Kho dữ liệu đã mã hóa 2 tầng CHMR2 (App-Bound) + khóa xuất bản dịch CHMV1 (Argon2id)."
+  ],
+  "library_sha256": "b98169fbdb72b73f46aba1bcc6471a1d1602d0722947ae954aa89b3659e8b68d",
+  "total_bytes": 25647471,
+  "files": [
+    {
+      "path": "library.json",
+      "sha256": "b98169fbdb72b73f46aba1bcc6471a1d1602d0722947ae954aa89b3659e8b68d",
+      "size": 10631,
+      "kind": "library"
+    },
+    {
+      "path": "books/vol5/chapters/prologue.json",
+      "sha256": "49c9f5bdd4905f0e451c26c9ccb04c7fd2c5b67850b49dddf8d190daebc184df",
+      "size": 21321,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "prologue"
+    },
+    {
+      "path": "books/vol5/chapters/ch1.json",
+      "sha256": "e58699279856ec1df78ad9d34210abb9d0913d7620a0782e0a320535c509b984",
+      "size": 850312,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ch1"
+    },
+    {
+      "path": "books/vol5/chapters/ch2.json",
+      "sha256": "35f72caaaad7e391793fa2d0afbf234cab8958fe4a0500cd4ca35dd7c8f24211",
+      "size": 713856,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ch2"
+    },
+    {
+      "path": "books/vol5/chapters/ch3.json",
+      "sha256": "9adf941b58f356ea184fd53995639cde36479e0b7d294a6dd2c96cea8d59eecc",
+      "size": 994379,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ch3"
+    },
+    {
+      "path": "books/vol5/chapters/ch4.json",
+      "sha256": "d57cab621edc4a89fbab3ceeb7e0e1243cbaa466fe7e51649af09a580b1f8ea9",
+      "size": 197288,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ch4"
+    },
+    {
+      "path": "books/vol5/chapters/afterword.json",
+      "sha256": "24e428a056280027d5972842120bdf19729c674e001ea4810660ca3836388746",
+      "size": 24080,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "afterword"
+    },
+    {
+      "path": "books/vol5/meta.json",
+      "sha256": "28a3a066a9339095104d92a92d5f7ac0efcd9e4857a9892a517282bbfffd669b",
+      "size": 3525,
+      "kind": "book_meta",
+      "volume": 5
+    },
+    {
+      "path": "books/vol6/chapters/prologue.json",
+      "sha256": "09db33bc953f3fe9cc2701510c3b6ef493e1fe36956fbfd1d225365c6c68c051",
+      "size": 24156,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "prologue"
+    },
+    {
+      "path": "books/vol6/chapters/ch5.json",
+      "sha256": "2f8da8fee0c893bb5c445bbf7fbe9a3a9d15f0185db2de1e1b90e6ccbd98e43a",
+      "size": 673557,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ch5"
+    },
+    {
+      "path": "books/vol6/chapters/ch6.json",
+      "sha256": "389f0d7ee9b546d06bb658d3fe8d7da5fb3477c076d233d6a85ab2a9860c5453",
+      "size": 937632,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ch6"
+    },
+    {
+      "path": "books/vol6/chapters/ch7.json",
+      "sha256": "05fb21e64786106611ec4c63674158122a034ac08f81e8d5a6914f0fc74ceb53",
+      "size": 877955,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ch7"
+    },
+    {
+      "path": "books/vol6/chapters/ch8.json",
+      "sha256": "1567e0e48d57bda3762336e397e09a8acb9e1d18c63d981a7e2688b099933548",
+      "size": 707727,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ch8"
+    },
+    {
+      "path": "books/vol6/chapters/epilogue1.json",
+      "sha256": "32e782ba5576af5314b7541119da96403e8051558f84aa92e6c029083cd1bbd2",
+      "size": 24515,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "epilogue1"
+    },
+    {
+      "path": "books/vol6/chapters/epilogue2.json",
+      "sha256": "d00f6868011dd975e59c8f8b1ab980c15dae9594ee97a906f4bab327a632cda5",
+      "size": 21270,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "epilogue2"
+    },
+    {
+      "path": "books/vol6/chapters/afterword.json",
+      "sha256": "0e27c3df21ebc3e0db81f09e8a6c6657226bd4a5237c2399890b7bd150084709",
+      "size": 25906,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "afterword"
+    },
+    {
+      "path": "books/vol6/meta.json",
+      "sha256": "bd13606d31b7ff811bd729f4c6d2338c63a5efa6664184835ec98af1cdb69af9",
+      "size": 4170,
+      "kind": "book_meta",
+      "volume": 6
+    },
+    {
+      "path": "books/vol7/chapters/ch1.json",
+      "sha256": "e736c4ccd477b3e41e6145683097c13e7b0f81bf7dcb21ed230682257950b369",
+      "size": 566474,
+      "kind": "chapter",
+      "volume": 7,
+      "chapter_id": "ch1"
+    },
+    {
+      "path": "books/vol7/chapters/ch2.json",
+      "sha256": "606648973f0c5245161cf0e5cbc4545dc3c1688948c723a6203e1ff7dcbbbf76",
+      "size": 1489854,
+      "kind": "chapter",
+      "volume": 7,
+      "chapter_id": "ch2"
+    },
+    {
+      "path": "books/vol7/chapters/ch3.json",
+      "sha256": "813194a26574b8b464ea5d45f1a6bfa73f1c889e7efacf7a167c19142e643219",
+      "size": 582623,
+      "kind": "chapter",
+      "volume": 7,
+      "chapter_id": "ch3"
+    },
+    {
+      "path": "books/vol7/chapters/ch4.json",
+      "sha256": "f5f319eb5d396d02fa193edf5c8e38ae8293eaa24f82cfadcd2872f1e1d22675",
+      "size": 155556,
+      "kind": "chapter",
+      "volume": 7,
+      "chapter_id": "ch4"
+    },
+    {
+      "path": "books/vol7/chapters/prologue_end.json",
+      "sha256": "01a398ffffd653325148bf287eb9c31c1c8574e37e455c07b048d20b35c5ddff",
+      "size": 16339,
+      "kind": "chapter",
+      "volume": 7,
+      "chapter_id": "prologue_end"
+    },
+    {
+      "path": "books/vol7/chapters/afterword.json",
+      "sha256": "63bb144cef5534aaa232abd10c1d01153c683247621b933f00ca670461bd949d",
+      "size": 126488,
+      "kind": "chapter",
+      "volume": 7,
+      "chapter_id": "afterword"
+    },
+    {
+      "path": "books/vol7/meta.json",
+      "sha256": "0e178e3ebf43d740dd9018b0e047935c6bb0a48d3ac0635ee16a3800b726b100",
+      "size": 3420,
+      "kind": "book_meta",
+      "volume": 7
+    },
+    {
+      "path": "books/vol8/chapters/prologue.json",
+      "sha256": "18334557124483def62caeaf11b6b255f5dc25a36550dad06a3b04e41cb73d05",
+      "size": 17180,
+      "kind": "chapter",
+      "volume": 8,
+      "chapter_id": "prologue"
+    },
+    {
+      "path": "books/vol8/chapters/ch1.json",
+      "sha256": "d5b8bfbf8402f9540a2da85d34670bba03300433850f056e111f9d3dfd8fc9da",
+      "size": 530784,
+      "kind": "chapter",
+      "volume": 8,
+      "chapter_id": "ch1"
+    },
+    {
+      "path": "books/vol8/chapters/ch2.json",
+      "sha256": "5f3dc36dd1ca9d3008b9d87d2663dca74360fe39c5f9def82213877f929397b9",
+      "size": 1092015,
+      "kind": "chapter",
+      "volume": 8,
+      "chapter_id": "ch2"
+    },
+    {
+      "path": "books/vol8/chapters/afterword.json",
+      "sha256": "d3c74ee0e4045e5eca7fab230630eb710ca4f029dd704bbb5195084d5cf1827f",
+      "size": 34331,
+      "kind": "chapter",
+      "volume": 8,
+      "chapter_id": "afterword"
+    },
+    {
+      "path": "books/vol8/meta.json",
+      "sha256": "29064c61f95074c6d1d03d3722e6f6b9894b446ff02bd2f90aedf289e90a2c12",
+      "size": 2291,
+      "kind": "book_meta",
+      "volume": 8
+    },
+    {
+      "path": "assets/vol5/v5_ch1_img01_p56.jpg",
+      "sha256": "2c8cd3f9efe2da5a3fb038f6666c93db5c813e160682b3a628dc0f2a634bb68c",
+      "size": 169284,
+      "kind": "asset",
+      "volume": 5
+    },
+    {
+      "path": "assets/vol5/v5_ch1_img02_p81.jpg",
+      "sha256": "c4875da632b111890401f8fdc817fe59176c171d8e8824cd72d5cba9d835ea26",
+      "size": 233446,
+      "kind": "asset",
+      "volume": 5
+    },
+    {
+      "path": "assets/vol5/v5_ch2_img01_p123.jpg",
+      "sha256": "296b717bb0757668d04eb2f6435960d5662945d99ff549b77aaa32f0efb5cf99",
+      "size": 187958,
+      "kind": "asset",
+      "volume": 5
+    },
+    {
+      "path": "assets/vol5/v5_ch2_img02_p151.jpg",
+      "sha256": "98aae32c0bbaff87bdb99f32b19a385d0e8a3d672cfff75fb0784f496d143546",
+      "size": 232446,
+      "kind": "asset",
+      "volume": 5
+    },
+    {
+      "path": "assets/vol5/v5_ch3_img01_p195.jpg",
+      "sha256": "2e1e4b497309d42631548363af22367dd4dc9775f59ed63b781d4364b4283d82",
+      "size": 166615,
+      "kind": "asset",
+      "volume": 5
+    },
+    {
+      "path": "assets/vol5/v5_ch3_img02_p200.jpg",
+      "sha256": "f292d03113cdfa4d4c54e5bc31c84efb5cfdf745086a6b50f50d45214aca857d",
+      "size": 233373,
+      "kind": "asset",
+      "volume": 5
+    },
+    {
+      "path": "assets/vol5/v5_ch3_img03_p213.jpg",
+      "sha256": "2a61ec60859d11f7af52c81cfab270bd9656fe1e917cd8640d9d16613961bf35",
+      "size": 159567,
+      "kind": "asset",
+      "volume": 5
+    },
+    {
+      "path": "assets/vol5/v5_ch3_img04_p225.jpg",
+      "sha256": "78f4d3dfdcf5d0fd0f465e9cf67898559c9c4ff17ff79cc9cd5f14e5230a8bd5",
+      "size": 244386,
+      "kind": "asset",
+      "volume": 5
+    },
+    {
+      "path": "assets/vol5/v5_ch4_img01_p263.jpg",
+      "sha256": "7044c7d5a38548a4c7e24e615d1d27eb2e93ce5f29394e5b27c1a1ce29045e10",
+      "size": 186381,
+      "kind": "asset",
+      "volume": 5
+    },
+    {
+      "path": "assets/vol5/v5_ch4_img02_p271.jpg",
+      "sha256": "7ed232261e8fe606ef82a60591bd04dc32c17315eaf64fcf91a9266a2d48765c",
+      "size": 206790,
+      "kind": "asset",
+      "volume": 5
+    },
+    {
+      "path": "assets/vol5/v5_cover.jpg",
+      "sha256": "dc6d87abe7925bf7a50bc5ef877dfd77904694ac0e5298fbf27b7742a8a4a75d",
+      "size": 420768,
+      "kind": "asset",
+      "volume": 5
+    },
+    {
+      "path": "assets/vol5/v5_front_02_p2.jpg",
+      "sha256": "304d51b2c0cd6113cd21221d149829fd1da49dd7d4feeec1d02026fee5115f69",
+      "size": 420768,
+      "kind": "asset",
+      "volume": 5
+    },
+    {
+      "path": "assets/vol5/v5_front_03_p4.jpg",
+      "sha256": "e0e21bca8a830e07f5df8cf545bf7e47ae8d9a1b97ae6f9a288c936bc5aff6ce",
+      "size": 369237,
+      "kind": "asset",
+      "volume": 5
+    },
+    {
+      "path": "assets/vol5/v5_front_04_p6.jpg",
+      "sha256": "af5bcca509abb1daa2c5bae48059a272c5b7b10c6979d3b082b7c81b42e59b91",
+      "size": 246182,
+      "kind": "asset",
+      "volume": 5
+    },
+    {
+      "path": "assets/vol5/v5_front_05_p8.jpg",
+      "sha256": "8b92aab7c248dd44c15d75c8e5ea64c986a9791d915457fa5f4f201b8a923561",
+      "size": 361617,
+      "kind": "asset",
+      "volume": 5
+    },
+    {
+      "path": "assets/vol5/v5_front_06_p9.jpg",
+      "sha256": "f9ececfa67addc0ab1a4a29d463110eefd70713ca678c28c7ae2535e288c935d",
+      "size": 419459,
+      "kind": "asset",
+      "volume": 5
+    },
+    {
+      "path": "assets/vol5/v5_front_07_p10.jpg",
+      "sha256": "64a4484ea3d1e2731d514c77c8b51dde54c314140418e6ccb6003aad3b0aa9d0",
+      "size": 75939,
+      "kind": "asset",
+      "volume": 5
+    },
+    {
+      "path": "assets/vol5/v5_front_08_p15.jpg",
+      "sha256": "cc62316e4fafd55b08206bd2c6d9003e547b80855b0b923444e6342be2076212",
+      "size": 410667,
+      "kind": "asset",
+      "volume": 5
+    },
+    {
+      "path": "assets/vol6/v6_ch5_img01_p27.jpg",
+      "sha256": "204c8d7f38038e9b704312e3a3f81b61d4d3e9487ed8562a2d29e6a26f86e34a",
+      "size": 201198,
+      "kind": "asset",
+      "volume": 6
+    },
+    {
+      "path": "assets/vol6/v6_ch5_img02_p62.jpg",
+      "sha256": "b173620ffe2dbdf144a72ebada502424c67e24c9887d5d0b5fff04298b292757",
+      "size": 209030,
+      "kind": "asset",
+      "volume": 6
+    },
+    {
+      "path": "assets/vol6/v6_ch6_img01_p103.jpg",
+      "sha256": "69fa20bc988ff0011bc09a6d75d9df9f2adda39897d0172efa64c33a6e5534a9",
+      "size": 165596,
+      "kind": "asset",
+      "volume": 6
+    },
+    {
+      "path": "assets/vol6/v6_ch6_img02_p180.jpg",
+      "sha256": "402323ac3306d544cb6d2365fd653c93d64bd550b5be1c507d0ba3c0fa5f2135",
+      "size": 210179,
+      "kind": "asset",
+      "volume": 6
+    },
+    {
+      "path": "assets/vol6/v6_ch7_img01_p218.jpg",
+      "sha256": "335f54f4e5d66294a7023ce8fb02e226ff566cd16ccd71c3a93401bda26f104d",
+      "size": 202464,
+      "kind": "asset",
+      "volume": 6
+    },
+    {
+      "path": "assets/vol6/v6_ch7_img02_p241.jpg",
+      "sha256": "74ec5674b7030a95a420cc5136b8a8531b40a02c26bf2e7097928e669016ea7e",
+      "size": 181678,
+      "kind": "asset",
+      "volume": 6
+    },
+    {
+      "path": "assets/vol6/v6_ch8_img01_p288.jpg",
+      "sha256": "1193db0524fec394a00f72289fb8acdb5b953fbd7efe177259c1d5ad1a8517aa",
+      "size": 218565,
+      "kind": "asset",
+      "volume": 6
+    },
+    {
+      "path": "assets/vol6/v6_ch8_img02_p310.jpg",
+      "sha256": "ff4c5ab8bd528e3d01d4bc72c3d1dcfc87ba39eba97704f0f01c80d90ba5455f",
+      "size": 238611,
+      "kind": "asset",
+      "volume": 6
+    },
+    {
+      "path": "assets/vol6/v6_ch8_img03_p326.jpg",
+      "sha256": "404a0cdf7190859af26266f0c9ac9b41a949d1832815bd9d99677f12d7e77019",
+      "size": 252547,
+      "kind": "asset",
+      "volume": 6
+    },
+    {
+      "path": "assets/vol6/v6_ch8_img04_p335.jpg",
+      "sha256": "b6f033ea1f4f2dfb7d11c9386e3da5ebad27e67cb009a1fa17057ad173a2f25b",
+      "size": 237294,
+      "kind": "asset",
+      "volume": 6
+    },
+    {
+      "path": "assets/vol6/v6_cover.jpg",
+      "sha256": "6d4b1b19982dab12044b736553edc3f6e28e0b18e5b3c2cc8ef964523f22f85c",
+      "size": 293413,
+      "kind": "asset",
+      "volume": 6
+    },
+    {
+      "path": "assets/vol6/v6_front_02_p2.jpg",
+      "sha256": "6f886294df68559d53e2e73f94a5d8945f3352fc0bcd064750507697aacec928",
+      "size": 276667,
+      "kind": "asset",
+      "volume": 6
+    },
+    {
+      "path": "assets/vol6/v6_front_03_p3.jpg",
+      "sha256": "2a9304a1b5c3c9aecc96310a658f46f855cadf05d716dbef386daf13ba5161c9",
+      "size": 243979,
+      "kind": "asset",
+      "volume": 6
+    },
+    {
+      "path": "assets/vol6/v6_front_04_p4.jpg",
+      "sha256": "1bb6e476ed0427520d062e104f6849d3aa437b481c368fb92edccdebc50272b5",
+      "size": 321100,
+      "kind": "asset",
+      "volume": 6
+    },
+    {
+      "path": "assets/vol6/v6_front_05_p5.jpg",
+      "sha256": "a98fafc69177f21dbf02f1a35dfb7f428dade0a47060b834d6f1f019a2cd1fa4",
+      "size": 312485,
+      "kind": "asset",
+      "volume": 6
+    },
+    {
+      "path": "assets/vol6/v6_front_06_p6.jpg",
+      "sha256": "65fc6eb6ad371131b64a12b03e0b2738109c0611f9271a840e4fbe9f8e5d054c",
+      "size": 75216,
+      "kind": "asset",
+      "volume": 6
+    },
+    {
+      "path": "assets/vol6/v6_front_07_p10.jpg",
+      "sha256": "15f5d9753d92a7af31f9c7920b16499de22a98240681085cc56fb8ffc82fc45b",
+      "size": 373852,
+      "kind": "asset",
+      "volume": 6
+    },
+    {
+      "path": "assets/vol7/v7_ch2_img01_p152.jpg",
+      "sha256": "cd81b1bcc4e678689459f1233787d3cfd05e6909f310f8f501dbe74df6ba8ccf",
+      "size": 208364,
+      "kind": "asset",
+      "volume": 7
+    },
+    {
+      "path": "assets/vol7/v7_ch2_img02_p199.jpg",
+      "sha256": "16e47b6b20bd43c4f9949f80ac553c3ccc4557b1927f4c2286c6c20ee8feb656",
+      "size": 234568,
+      "kind": "asset",
+      "volume": 7
+    },
+    {
+      "path": "assets/vol7/v7_ch2_img03_p207.jpg",
+      "sha256": "0f090ad314bc26752a5f3df92eb37a6123ad68306e0c4e0061c32eec79bc4647",
+      "size": 212576,
+      "kind": "asset",
+      "volume": 7
+    },
+    {
+      "path": "assets/vol7/v7_ch2_img04_p230.jpg",
+      "sha256": "19ce9697a1789a303a22ad0124c949973e38e0a578d214afc758c784a45ae989",
+      "size": 248676,
+      "kind": "asset",
+      "volume": 7
+    },
+    {
+      "path": "assets/vol7/v7_ch2_img05_p241.jpg",
+      "sha256": "f90a718b5eef9e6aa8831af9ed3f22ccc8bdcbe05329db7e74a0658512294971",
+      "size": 209498,
+      "kind": "asset",
+      "volume": 7
+    },
+    {
+      "path": "assets/vol7/v7_ch3_img01_p288.jpg",
+      "sha256": "bbea85e6ecc84bd6a7d110300b74e7fde1b1e86b4a03777a382ba54541727686",
+      "size": 214819,
+      "kind": "asset",
+      "volume": 7
+    },
+    {
+      "path": "assets/vol7/v7_ch3_img02_p305.jpg",
+      "sha256": "5db22332c611a8782bca11fc18a44e9d34449fde418c4479d7e948f833563233",
+      "size": 187043,
+      "kind": "asset",
+      "volume": 7
+    },
+    {
+      "path": "assets/vol7/v7_ch3_img03_p328.jpg",
+      "sha256": "17bab51fb7e56e58a0387829f21e6471745355a3cec72095bb12d245ab066aa8",
+      "size": 164191,
+      "kind": "asset",
+      "volume": 7
+    },
+    {
+      "path": "assets/vol7/v7_ch3_img04_p349.jpg",
+      "sha256": "8e8dd317667a83ed2df71f5524cb31435ee42052a29fe31357e8d61ee1b60d9a",
+      "size": 288699,
+      "kind": "asset",
+      "volume": 7
+    },
+    {
+      "path": "assets/vol7/v7_ch4_img01_p369.jpg",
+      "sha256": "c865b5909b8d130fdcd78a9026d6a30e526e6e2a45a4c4862bc1f8aaadf0c7fd",
+      "size": 137077,
+      "kind": "asset",
+      "volume": 7
+    },
+    {
+      "path": "assets/vol7/v7_cover.jpg",
+      "sha256": "4ec2e9d9fc9c99df94ef29b703616c02f04d025b9b42ee763ae78c8d0b01e490",
+      "size": 305975,
+      "kind": "asset",
+      "volume": 7
+    },
+    {
+      "path": "assets/vol7/v7_front_02_p2.jpg",
+      "sha256": "1f95a509c48bfa43c842c4cf6b222e763a77f8b16f2ae7a44d20440259410b7b",
+      "size": 209643,
+      "kind": "asset",
+      "volume": 7
+    },
+    {
+      "path": "assets/vol7/v7_front_03_p3.jpg",
+      "sha256": "504a91b08d61d1e1f5a4fced77b441c2ef4ef08806c845b6c3a66311a3e4ca07",
+      "size": 335728,
+      "kind": "asset",
+      "volume": 7
+    },
+    {
+      "path": "assets/vol7/v7_front_04_p4.jpg",
+      "sha256": "cd155aeabf8ceb2732c90086001020127eed67b3798b8b37361b13a4a36bb4c4",
+      "size": 516698,
+      "kind": "asset",
+      "volume": 7
+    },
+    {
+      "path": "assets/vol7/v7_front_05_p5.jpg",
+      "sha256": "1621f286b20ac82191e322fff357a602ecc0bb17e1f98d84279982438a08b310",
+      "size": 346545,
+      "kind": "asset",
+      "volume": 7
+    },
+    {
+      "path": "assets/vol7/v7_front_06_p6.jpg",
+      "sha256": "cd9b431d99d7ffc162c8258aba865952efc46e5db02dba42acca11c93ba80bd4",
+      "size": 241393,
+      "kind": "asset",
+      "volume": 7
+    },
+    {
+      "path": "assets/vol7/v7_front_07_p7.jpg",
+      "sha256": "1bf884c57e3bcf66dddecc2acd94fe50252019d8be9cef30d94ba89a4ccd9d60",
+      "size": 76349,
+      "kind": "asset",
+      "volume": 7
+    },
+    {
+      "path": "assets/vol7/v7_front_08_p12.jpg",
+      "sha256": "3c54af084cb1495bc338e80e28dcb80c6986fa035c8e67669a2863524034a07f",
+      "size": 410561,
+      "kind": "asset",
+      "volume": 7
+    },
+    {
+      "path": "assets/vol8/v8_ch1_img01_p22.png",
+      "sha256": "84a532339fb301aa714c6e1adb56b2c800c8d0d69ecf8efce3d29f10bf1f32d9",
+      "size": 354657,
+      "kind": "asset",
+      "volume": 8
+    },
+    {
+      "path": "assets/vol8/v8_ch1_img02_p53.jpg",
+      "sha256": "deaf3fce1515f89c056016074e58018a3cf6e742e38aaf6fe401f0e5ae112bb9",
+      "size": 100635,
+      "kind": "asset",
+      "volume": 8
+    },
+    {
+      "path": "assets/vol8/v8_ch2_img01_p80.jpg",
+      "sha256": "acd4010bf289abc48c9540caa7fb9a2ada54765a3c1961dd12ea0683d3448715",
+      "size": 104579,
+      "kind": "asset",
+      "volume": 8
+    },
+    {
+      "path": "assets/vol8/v8_ch2_img02_p98.jpg",
+      "sha256": "129bc9ffa58dfc2e64acf5155702f6534039b51016e70c1462d255f647d65b27",
+      "size": 87488,
+      "kind": "asset",
+      "volume": 8
+    },
+    {
+      "path": "assets/vol8/v8_ch2_img03_p131.jpg",
+      "sha256": "b11abe05f0b62507b27ffb7be316d73672e6adfe81da11a764fdd168db22b46b",
+      "size": 85092,
+      "kind": "asset",
+      "volume": 8
+    },
+    {
+      "path": "assets/vol8/v8_ch2_img04_p133.jpg",
+      "sha256": "6b9dabffca57bf76d5822f908a9a959e169aaa53be17441b3fb705b91ab78f0d",
+      "size": 83025,
+      "kind": "asset",
+      "volume": 8
+    },
+    {
+      "path": "assets/vol8/v8_ch2_img05_p142.jpg",
+      "sha256": "57b5503ece1905f24cff0a7a509ddb078bc3135d0ab6332a4436fb9290cf17a1",
+      "size": 77019,
+      "kind": "asset",
+      "volume": 8
+    },
+    {
+      "path": "assets/vol8/v8_ch2_img06_p149.jpg",
+      "sha256": "d1a8a9995c5a1c0b8be89982f807d5950dfa6035c2fc165b6bb5dfc51cdb00e2",
+      "size": 75789,
+      "kind": "asset",
+      "volume": 8
+    },
+    {
+      "path": "assets/vol8/v8_ch2_img07_p165.jpg",
+      "sha256": "b825ae0b98f622b0d1a64654dfc177293031e01be9c060a4205721276be3b5b3",
+      "size": 70912,
+      "kind": "asset",
+      "volume": 8
+    },
+    {
+      "path": "assets/vol8/v8_ch2_img08_p175.jpg",
+      "sha256": "607518bd8df349c5b23c759ce9bf4830cca3a10d798e5104038d83ab48f4144c",
+      "size": 79337,
+      "kind": "asset",
+      "volume": 8
+    },
+    {
+      "path": "assets/vol8/v8_ch2_img09_p185.jpg",
+      "sha256": "664a70fb243b2374d30c4cdb9e3b46de43e71505dac39a80f3d1ae80e547ea3a",
+      "size": 80392,
+      "kind": "asset",
+      "volume": 8
+    },
+    {
+      "path": "assets/vol8/v8_cover.jpg",
+      "sha256": "b257e1a1ad9912db10fb674c0d1b39c1f9f3a1944967499ed3f7ef4baa3058ec",
+      "size": 126741,
+      "kind": "asset",
+      "volume": 8
+    },
+    {
+      "path": "assets/vol8/v8_front_02_p2.jpg",
+      "sha256": "645b1b6d8379fddc6ce75bd62d78c2a1a2a4366a9b82830c6b34c9e79d281e76",
+      "size": 83025,
+      "kind": "asset",
+      "volume": 8
+    },
+    {
+      "path": "assets/vol8/v8_front_03_p2.jpg",
+      "sha256": "f2232cf699bbc2cd6d555fed09c4ccb6c2a283dc55102eb7aef34440b5a0f52e",
+      "size": 103149,
+      "kind": "asset",
+      "volume": 8
+    },
+    {
+      "path": "assets/vol8/v8_front_04_p3.jpg",
+      "sha256": "d87b29d73fd8c1ecf60a3352664c1a797ca3a94162ddc98cbe2434b2a28cd968",
+      "size": 98836,
+      "kind": "asset",
+      "volume": 8
+    }
+  ],
+  "encrypted": "CHMR2",
+  "owner_verifier": "Q0hNVjEBWeN5Cv5U7BHdTfIYwhiXHdElbP5Nlq384JRmYlUe0n4n60gRmbU5t4gx1bttKKylzqOZrPObWtK6yi+gcsYl9vg="
+}
