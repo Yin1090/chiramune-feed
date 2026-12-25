@@ -2,8 +2,8 @@
   "schema_version": 1,
   "feed_version": "2026.12.26.0321",
   "updated_at": "2026-12-25T20:21:37.1876544Z",
-  "app_version": "6.3.0",
-  "apk_download_url": "https://github.com/Yin1090/chiramune-feed/releases/download/v6.3.0/ChiramuneReader-v6.3.0-android.apk",
+  "app_version": "6.3.1",
+  "apk_download_url": "https://github.com/Yin1090/chiramune-feed/releases/download/v6.3.1/ChiramuneReader-v6.3.1-android.apk",
   "changelog": [
     "Kho dữ liệu đã mã hóa 2 tầng CHMR2 (App-Bound) + khóa xuất bản dịch CHMV1 (Argon2id)."
   ],
