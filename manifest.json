@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "feed_version": "2026.12.26.0307",
-  "updated_at": "2026-12-25T20:07:12.6066932Z",
-  "app_version": "6.1.0",
-  "apk_download_url": "https://github.com/Yin1090/chiramune-feed/releases/download/v6.1.0/ChiramuneReader-v6.1.0-android.apk",
+  "feed_version": "2026.12.26.0321",
+  "updated_at": "2026-12-25T20:21:37.1876544Z",
+  "app_version": "6.2.0",
+  "apk_download_url": "https://github.com/Yin1090/chiramune-feed/releases/download/v6.2.0/ChiramuneReader-v6.2.0-android.apk",
   "changelog": [
     "Kho dữ liệu đã mã hóa 2 tầng CHMR2 (App-Bound) + khóa xuất bản dịch CHMV1 (Argon2id)."
   ],
@@ -714,5 +714,5 @@
     }
   ],
   "encrypted": "CHMR2",
-  "owner_verifier": "Q0hNVjEBWeN5Cv5U7BHdTfIYwhiXHdElbP5Nlq384JRmYlUe0n4n60gRmbU5t4gx1bttKKylzqOZrPObWtK6yi+gcsYl9vg="
+  "owner_verifier": "Q0hNVjEBNqXq4u7Sw+Ez8zHYvkODUwT2C1llHpbGwrZR5u8Ky2E4Y8iS6U1LcOzvPhIRa29GNDoozthC/aj6ws5/ujZG9LI="
 }
