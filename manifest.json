@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "feed_version": "2026.12.29.2243",
-  "updated_at": "2026-12-29T22:43:42.469205200+00:00",
+  "feed_version": "2026.12.30.0323",
+  "updated_at": "2026-12-30T03:24:05.015975100+00:00",
   "app_version": "7.1.0",
   "apk_download_url": "https://github.com/Yin1090/chiramune-feed/releases/download/v7.1.0/ChiramuneReader-v7.1.0-android.apk",
   "apk_sha256": "38c75b9a591d71a6d97c207546a9ce1091247262de864b5506f03e20a7a5b422",
@@ -9,6 +9,7 @@
   "win_update_sha256": "5b35e0024bc507b1ae85380f8277079f52e04a8976fa4b70cd3c351ffb1c2786",
   "win_setup_url": "https://github.com/Yin1090/chiramune-feed/releases/download/v7.1.0/ChiramuneReader-v7.1.0-Setup.exe",
   "changelog": [
+    "Thiên Sứ Nhà Bên: thay ảnh bìa gốc Hanekoto cho tập Twitter SS & Q&A (vol102)",
     "Thêm trọn bộ Tiểu Thư Quốc Gia & 300 Triệu (5 Tập, 175 chương, 379,426 từ Việt, CHMR2).",
     "Thêm 2 bộ LN mới trọn vẹn Tập 1: Bạn Gái Dị Giới (69.5k từ) & Hội Trưởng và Tiểu Thư Bắc Âu (65.3k từ) — giữ hậu tố Nhật, mã hóa CHMR2.",
     "Thiên Sứ Nhà Bên: dệt mở rộng lãng mạn R15+ liền mạch giữa chương chính Tập 1–12, gỡ V18 rời (17 tập, 322 chương, 1.62M từ Việt)",
@@ -19,23 +20,22 @@
     "Update Thiên Sứ Nhà Bên full 18/18 tập (thêm Tập 17 Twitter SS & Q&A, 316 chương)",
     "Thêm bộ Thiên Sứ Nhà Bên (17 tập, 271 chương, 1.51M từ Việt, 691 ảnh gốc Hanekoto).",
     "Bổ sung bộ thứ 3 (phát hành sớm): Lãnh chúa vùng quê hẻo lánh — 4 chương đầu đã dịch (18.403 từ, đầy đủ nhãn thoại & POV).",
-    "v7.1.0: Nhãn nhân vật cho lời thoại, dải đánh dấu góc nhìn tự thoại (POV) và tab Nhân vật cho toàn bộ Chitose Tập 5–8 (24 chương, 7.043 lượt thoại) & OreTrauma Tập 1–6 (99 chương, 5.282 lượt thoại).",
-    "Kho dữ liệu đã mã hóa 2 tầng CHMR2 (App-Bound) + khóa xuất bản dịch CHMV1 (Argon2id)."
+    "v7.1.0: Nhãn nhân vật cho lời thoại, dải đánh dấu góc nhìn tự thoại (POV) và tab Nhân vật cho toàn bộ Chitose Tập 5–8 (24 chương, 7.043 lượt thoại) & OreTrauma Tập 1–6 (99 chương, 5.282 lượt thoại)."
   ],
-  "library_sha256": "e24f54679dd8958843800cd61950c0025da92162047bafb0e1b2770667b8f3eb",
+  "library_sha256": "02903abb6cae17d25bf755e915ce290326614c66c3c44972be9830e0811dd656",
   "total_bytes": 29706794,
   "encrypted": "CHMR2",
   "owner_verifier": "Q0hNVjEBNqXq4u7Sw+Ez8zHYvkODUwT2C1llHpbGwrZR5u8Ky2E4Y8iS6U1LcOzvPhIRa29GNDoozthC/aj6ws5/ujZG9LI=",
   "files": [
     {
       "path": "library.json",
-      "sha256": "e24f54679dd8958843800cd61950c0025da92162047bafb0e1b2770667b8f3eb",
+      "sha256": "02903abb6cae17d25bf755e915ce290326614c66c3c44972be9830e0811dd656",
       "size": 10631,
       "kind": "library"
     },
     {
       "path": "books/vol5/chapters/prologue.json",
-      "sha256": "48eb6bf85068992db81928c0a976f552f044512d41d6f9740f52086b09ec579f",
+      "sha256": "22e03b913db2df88d0c83d10bc612c6bb4212fed5f38c131db68e88fbabc5b9c",
       "size": 26733,
       "kind": "chapter",
       "volume": 5,
@@ -43,7 +43,7 @@
     },
     {
       "path": "books/vol5/chapters/ch1.json",
-      "sha256": "2a09c5b2d1038eb210b8fbe88f48fdd8357c4a7601defd2bbd0d4e560ad0e497",
+      "sha256": "1c79e687ae6047a5f6cfc8289e163bf8c169c1dfd6f13cdb60250576dfab980b",
       "size": 1144050,
       "kind": "chapter",
       "volume": 5,
@@ -51,7 +51,7 @@
     },
     {
       "path": "books/vol5/chapters/ch2.json",
-      "sha256": "bb0bd3c31d9b48c9e6dc40a862715ee0d5ae83b3fea61464caca5519e1ed5a6f",
+      "sha256": "89957d27463be403186364f7f66edaf51a65bf8ecc940036ce1dc842bbf677c9",
       "size": 962302,
       "kind": "chapter",
       "volume": 5,
@@ -59,7 +59,7 @@
     },
     {
       "path": "books/vol5/chapters/ch3.json",
-      "sha256": "fbc32fbb4352ba591fe7873db59c111f0b640303a948835e83053d0d2765139a",
+      "sha256": "822316c9dcfc565676b8124ffa0249b572ef2b8b1e47ee1c4bc6d8b91b63378f",
       "size": 1359609,
       "kind": "chapter",
       "volume": 5,
@@ -67,7 +67,7 @@
     },
     {
       "path": "books/vol5/chapters/ch4.json",
-      "sha256": "3b7e8e6a663233ea056fd895aae2d87548e3eed84c3c69ab0e720088d0399e20",
+      "sha256": "6eb58ec5bf0ec61d6ef4cf8cb5fd70e55a81f4910d724dca6443bf65681b1f61",
       "size": 273119,
       "kind": "chapter",
       "volume": 5,
@@ -75,7 +75,7 @@
     },
     {
       "path": "books/vol5/chapters/afterword.json",
-      "sha256": "be955fbe771edb49827dc0c42558ec6688db9bc8a1a244c8ad67cdf8c28495bf",
+      "sha256": "b8d5e52f8df420ef52ac62b9a82af542eaf2443895dd28dcc331dcc242c5f6eb",
       "size": 29271,
       "kind": "chapter",
       "volume": 5,
@@ -83,14 +83,14 @@
     },
     {
       "path": "books/vol5/meta.json",
-      "sha256": "eb25bf0a7cf60b1638724b90a8d4b396ab93db7a188bbac2a9598d420041b9f0",
+      "sha256": "27ec8efdf626a8acb73b5f0ac974eca90f46ab25e0769215bd71467f9ab19fe8",
       "size": 11212,
       "kind": "book_meta",
       "volume": 5
     },
     {
       "path": "books/vol6/chapters/prologue.json",
-      "sha256": "25d6d164dd86befd40ac155d8484add9ac1d5c1d158d2ea6c1e2bb83ebbb341b",
+      "sha256": "9aba30312c80610f0ecaf5ab09992216363f9c5485166e3e18797c5dbec219d5",
       "size": 29958,
       "kind": "chapter",
       "volume": 6,
@@ -98,7 +98,7 @@
     },
     {
       "path": "books/vol6/chapters/ch5.json",
-      "sha256": "78209cbb79624b528f90e8b6b3d0140482a1f52bc775e1b0cfeeb9430cffd9c2",
+      "sha256": "0376dbba1055233db969f31c956788576cdbc0850bc04173b2bed13dc8e980e3",
       "size": 910401,
       "kind": "chapter",
       "volume": 6,
@@ -106,7 +106,7 @@
     },
     {
       "path": "books/vol6/chapters/ch6.json",
-      "sha256": "dfbbb7ae61c4317b15b6889721c4c2445eac333dbf3397fae18357e9c83c8210",
+      "sha256": "4e05f63097c1f310abe258b2852c0d05869e29b968b7a3e8f897c6ae68704bad",
       "size": 1271768,
       "kind": "chapter",
       "volume": 6,
@@ -114,7 +114,7 @@
     },
     {
       "path": "books/vol6/chapters/ch7.json",
-      "sha256": "c1feb990f06f54742497b47ac09a7e6a45dd31e3f22c6c4a9d12a4c2ba7dc982",
+      "sha256": "1f8a71efebf99ebb6403bdb5328a4ced33b7c538f4c8750d4a2fb78a8150ecf1",
       "size": 1215748,
       "kind": "chapter",
       "volume": 6,
@@ -122,7 +122,7 @@
     },
     {
       "path": "books/vol6/chapters/ch8.json",
-      "sha256": "b23cebb97253639f607fafda4a18ec519a58f1b659bd770ecf3eb58ad371ae8a",
+      "sha256": "2fb68f288471baad8782fd28f2656cb92a7de7c2c5cbd92e57f18ead30f74a42",
       "size": 985856,
       "kind": "chapter",
       "volume": 6,
@@ -130,7 +130,7 @@
     },
     {
       "path": "books/vol6/chapters/epilogue1.json",
-      "sha256": "5b7c4222a281fb5d8880b0818ad57fd2400f1ae3aeb30be55791986eaaebd375",
+      "sha256": "5594d2d65514ba3b2ea44d268dbc6f7c775ba5ea8709939ce2fa1690ada37f7e",
       "size": 30429,
       "kind": "chapter",
       "volume": 6,
@@ -138,7 +138,7 @@
     },
     {
       "path": "books/vol6/chapters/epilogue2.json",
-      "sha256": "33ca14c293dd062b906788ef79e1dfce59ab488501b4536e12eb3e7c2be334a4",
+      "sha256": "f93d3f7d4e67242d001939081cd76c54b011cfb1f974d1469764eef9a900c33b",
       "size": 26859,
       "kind": "chapter",
       "volume": 6,
@@ -146,7 +146,7 @@
     },
     {
       "path": "books/vol6/chapters/afterword.json",
-      "sha256": "01dc13c2a47c3b5e294330b3e1eb8cf5e13333ae3ac39f4472e7dc2c2453f581",
+      "sha256": "a406cb5ac58f7d960647287699cfe38408e07c0285587be38d6c6e4194c6ece6",
       "size": 30295,
       "kind": "chapter",
       "volume": 6,
@@ -154,14 +154,14 @@
     },
     {
       "path": "books/vol6/meta.json",
-      "sha256": "b446baf7cd2f51f45a113c5e409d8ff5f911edb96b27c6a9895d30134d7a51b2",
+      "sha256": "3e9c268195b47a64cf24e10224e6bac87c4453780605cbc7d2945b083e1805fd",
       "size": 11472,
       "kind": "book_meta",
       "volume": 6
     },
     {
       "path": "books/vol7/chapters/ch1.json",
-      "sha256": "c6fcb6bc19b69a72d4ac5fc6b1503253e0f3e96c57044875f8ecadc755b62544",
+      "sha256": "1eb77d7ccdba0ba2ddc88ea4c23d0452bec3c96062038d922461da9ca7ca9b18",
       "size": 786276,
       "kind": "chapter",
       "volume": 7,
@@ -169,7 +169,7 @@
     },
     {
       "path": "books/vol7/chapters/ch2.json",
-      "sha256": "a469ca04e9e273d63ea9c64fb3f6df46e7611e58cf018af99654364bec9940be",
+      "sha256": "84de6ede0b588cf369e14b70087e50f987d5c6d3d917f257c4b16a94fe4a2edf",
       "size": 2118163,
       "kind": "chapter",
       "volume": 7,
@@ -177,7 +177,7 @@
     },
     {
       "path": "books/vol7/chapters/ch3.json",
-      "sha256": "1135200d30be29d8c900038806adbe282dfd71b74defd73a57cbc3d1217e498e",
+      "sha256": "653bd96c6420e07bbd81d7c4a5aff13bde9daa7fa742ff7780c1b85ecf50adf0",
       "size": 839655,
       "kind": "chapter",
       "volume": 7,
@@ -185,7 +185,7 @@
     },
     {
       "path": "books/vol7/chapters/ch4.json",
-      "sha256": "db0651bcd713877ec395d73c35e7d90bc8c14eb915fb31b4c431955e4d675f19",
+      "sha256": "5abf38b316594e2938b5ecfffd9c8d7f713df1557da63352460f45ca076c0959",
       "size": 222006,
       "kind": "chapter",
       "volume": 7,
@@ -193,7 +193,7 @@
     },
     {
       "path": "books/vol7/chapters/prologue_end.json",
-      "sha256": "5ad237015848eeb4c2df1db8c7ab8c64df304b6f0849abb68a1f1cacb3cf7e86",
+      "sha256": "d5310539065981302f0479a40c6e7bb5c3f58e5cdd8131ae3039a08deeb962de",
       "size": 21632,
       "kind": "chapter",
       "volume": 7,
@@ -201,7 +201,7 @@
     },
     {
       "path": "books/vol7/chapters/afterword.json",
-      "sha256": "25cccfcbc628eac45e253c1065df06b2dcc3eead82241a14db1821a135d66a33",
+      "sha256": "e7710447ced9d6c7919a67160dd21be4f1f42cba19464fcde67cf6dca1f6f7ba",
       "size": 161798,
       "kind": "chapter",
       "volume": 7,
@@ -209,14 +209,14 @@
     },
     {
       "path": "books/vol7/meta.json",
-      "sha256": "48b0b6247c641819a4a8cf2b8f54e32d9755df97edd69ef98e0e3f269eee3faf",
+      "sha256": "04f408284912f41be1b711685312de4617298b68cb890cdd038dcf23454812cc",
       "size": 11841,
       "kind": "book_meta",
       "volume": 7
     },
     {
       "path": "books/vol8/chapters/prologue.json",
-      "sha256": "0f1b2c7f4525233d15df03bf664e2b82071c14a3822283223dfb2f6d182c66ec",
+      "sha256": "f1e0b704cd4d78c699b2660e4a0eca60aad7f3f78fde6236abc50b5896f2f376",
       "size": 21821,
       "kind": "chapter",
       "volume": 8,
@@ -224,7 +224,7 @@
     },
     {
       "path": "books/vol8/chapters/ch1.json",
-      "sha256": "d45a9007569a43162d964ee6bc705a92c15831f13a907936652dfc215b479fa4",
+      "sha256": "03f3705b90a82b7436014ec39204269c0247d292ae23a21fc4242457805e08bc",
       "size": 709478,
       "kind": "chapter",
       "volume": 8,
@@ -232,7 +232,7 @@
     },
     {
       "path": "books/vol8/chapters/ch2.json",
-      "sha256": "feda81b094b4869d4d7f6c412bee28dd772049631ae9ab38e22eb60b21150871",
+      "sha256": "506c5df424d4b6b15ae8f35f8bd6368cf6c9974dd26801f895c34271539d206f",
       "size": 1514738,
       "kind": "chapter",
       "volume": 8,
@@ -240,7 +240,7 @@
     },
     {
       "path": "books/vol8/chapters/afterword.json",
-      "sha256": "99cf2af34d80da935ee61bf042c5ea3f335f603367d893453c9b931f1ae8ea43",
+      "sha256": "f938ae4b769e7ee4af9252ac19e3798d043c6ae7909ef6e5ce113e2f6dff6b91",
       "size": 41214,
       "kind": "chapter",
       "volume": 8,
@@ -248,7 +248,7 @@
     },
     {
       "path": "books/vol8/meta.json",
-      "sha256": "53944eb823de0599c609ed4a1b9a4d240342af796e5e7094376305b566df2fa7",
+      "sha256": "fa463906a30c84ca7edaefe2e4e064e8c72b59a2c3ac296bdfdccedfa82d16c3",
       "size": 10623,
       "kind": "book_meta",
       "volume": 8
